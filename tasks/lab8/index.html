@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>KILN &amp; TERRA — Architectural Stoneware Studio</title>
+
+		<!-- Editorial Typography -->
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+
+		<!-- Bootstrap 5.3 CSS -->
+		<link
+			href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+			rel="stylesheet"
+			integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+			crossorigin="anonymous"
+		/>
+
+		<!-- Bootstrap Icons -->
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+		/>
+
+		<!-- Custom Zero-Blue Theme -->
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- Responsive Navigation Bar (Brand, Links, Dropdown, Search Bar, Toggler) -->
+		<nav class="navbar navbar-expand-lg sticky-top studio-navbar py-3">
+			<div class="container">
+				<!-- Brand Name -->
+				<a
+					class="navbar-brand d-flex align-items-center gap-2 fw-bold"
+					href="#top"
+				>
+					<i class="bi bi-hexagon-half text-primary fs-4"></i>
+					<span class="brand-title">KILN &amp; TERRA</span>
+				</a>
+
+				<!-- Responsive Toggle Button -->
+				<button
+					class="navbar-toggler"
+					type="button"
+					data-bs-toggle="collapse"
+					data-bs-target="#studioNavbar"
+					aria-controls="studioNavbar"
+					aria-expanded="false"
+					aria-label="Toggle navigation"
+				>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+
+				<!-- Collapsible Links, Dropdown & Search Bar -->
+				<div class="collapse navbar-collapse" id="studioNavbar">
+					<ul
+						class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4 gap-lg-2"
+					>
+						<li class="nav-item">
+							<a
+								class="nav-link active fw-semibold"
+								aria-current="page"
+								href="#top"
+								>Home</a
+							>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link fw-medium" href="#collection"
+								>Collection</a
+							>
+						</li>
+
+						<!-- Dropdown Menu -->
+						<li class="nav-item dropdown">
+							<a
+								class="nav-link dropdown-toggle fw-medium"
+								href="#"
+								role="button"
+								data-bs-toggle="dropdown"
+								aria-expanded="false"
+							>
+								Categories
+							</a>
+							<ul class="dropdown-menu studio-dropdown">
+								<li>
+									<a
+										class="dropdown-item filter-option"
+										href="#collection"
+										data-filter="all"
+									>
+										<i
+											class="bi bi-grid me-2 text-primary"
+										></i
+										>All Stoneware Pieces
+									</a>
+								</li>
+								<li><hr class="dropdown-divider" /></li>
+								<li>
+									<a
+										class="dropdown-item filter-option"
+										href="#collection"
+										data-filter="amphora"
+									>
+										<i
+											class="bi bi-flower1 me-2 text-primary"
+										></i
+										>Architectural Amphoras
+									</a>
+								</li>
+								<li>
+									<a
+										class="dropdown-item filter-option"
+										href="#collection"
+										data-filter="bowl"
+									>
+										<i
+											class="bi bi-circle-half me-2 text-primary"
+										></i
+										>Tableware &amp; Bowls
+									</a>
+								</li>
+								<li>
+									<a
+										class="dropdown-item filter-option"
+										href="#collection"
+										data-filter="carafe"
+									>
+										<i
+											class="bi bi-cup-straw me-2 text-primary"
+										></i
+										>Carafes &amp; Pitchers
+									</a>
+								</li>
+							</ul>
+						</li>
+
+						<li class="nav-item">
+							<a class="nav-link fw-medium" href="#footer-contact"
+								>Contact</a
+							>
+						</li>
+					</ul>
+
+					<!-- Search Bar -->
+					<form class="d-flex" role="search" id="searchForm">
+						<div class="input-group">
+							<input
+								class="form-control studio-search-input"
+								type="search"
+								id="searchInput"
+								placeholder="Search vessels..."
+								aria-label="Search vessels"
+							/>
+							<button
+								class="btn btn-primary"
+								type="submit"
+								aria-label="Search"
+							>
+								<i class="bi bi-search"></i>
+							</button>
+						</div>
+					</form>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Header Section -->
+		<header id="top" class="hero-header py-5">
+			<div class="container py-lg-4">
+				<div class="row align-items-center g-5">
+					<div class="col-12 col-lg-6 text-center text-lg-start">
+						<span
+							class="badge studio-badge text-uppercase fw-semibold px-3 py-2 mb-3"
+						>
+							<i class="bi bi-fire me-1"></i> Wood-Fired Edition
+							04
+						</span>
+						<h1 class="display-4 fw-bold mb-3 hero-heading">
+							Handcrafted stoneware shaped by raw earth and fire.
+						</h1>
+						<p class="lead text-stone mb-4">
+							We craft small-batch architectural vessels, table
+							bowls, and carafes from unrefined iron-rich clay and
+							natural wood-ash glazes—built for warm, tactile
+							interiors.
+						</p>
+						<div
+							class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-3"
+						>
+							<a
+								href="#collection"
+								class="btn btn-primary btn-lg px-4 fw-semibold"
+							>
+								<i
+									class="bi bi-arrow-down-right-circle me-2"
+								></i
+								>Explore Collection
+							</a>
+							<a
+								href="#footer-contact"
+								class="btn btn-outline-dark btn-lg px-4 fw-semibold"
+							>
+								<i class="bi bi-envelope-paper me-2"></i>Studio
+								Inquiry
+							</a>
+						</div>
+					</div>
+
+					<div class="col-12 col-lg-6">
+						<div class="hero-image-card p-3 p-md-4">
+							<img
+								src="images/hero-studio.svg"
+								class="img-fluid rounded-3 w-100"
+								alt="Three handcrafted stoneware vessels arranged on a warm limestone plinth"
+							/>
+							<div
+								class="d-flex justify-content-between align-items-center mt-3 px-1"
+							>
+								<span class="small text-stone fst-italic"
+									>Fig. 01 &mdash; Reduction-Fired Studio
+									Trio</span
+								>
+								<span class="small fw-bold text-primary"
+									>1,300&deg;C Cone 10</span
+								>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- Main Content: Responsive 3-Card Grid Section -->
+		<main id="collection" class="py-5">
+			<div class="container">
+				<!-- Section Heading & Alignment -->
+				<div
+					class="row align-items-end mb-4 pb-2 border-bottom studio-divider"
+				>
+					<div class="col-12 col-md-8 text-center text-md-start">
+						<p
+							class="text-uppercase fw-bold text-primary small mb-1 letter-wide"
+						>
+							Curated Catalog
+						</p>
+						<h2 class="fw-bold mb-0">Featured Stoneware Vessels</h2>
+					</div>
+					<div
+						class="col-12 col-md-4 text-center text-md-end mt-2 mt-md-0"
+					>
+						<button
+							type="button"
+							id="resetFilterBtn"
+							class="btn btn-sm btn-outline-dark d-none"
+						>
+							<i class="bi bi-arrow-counterclockwise me-1"></i
+							>Show All 3 Pieces
+						</button>
+					</div>
+				</div>
+
+				<!-- Bootstrap Responsive Grid: 3 Cards -->
+				<div class="row g-4" id="cardsGrid">
+					<!-- Card 1 -->
+					<div
+						class="col-12 col-md-6 col-lg-4 vessel-col"
+						data-category="amphora"
+					>
+						<div class="card studio-card h-100">
+							<img
+								src="images/vessel-amphora.svg"
+								class="card-img-top"
+								alt="Solis Monolith Amphora in terracotta iron glaze"
+							/>
+							<div class="card-body d-flex flex-column p-4">
+								<div
+									class="d-flex justify-content-between align-items-center mb-2"
+								>
+									<span class="badge studio-tag"
+										>No. 01 &bull; Amphora</span
+									>
+									<span class="fw-bold fs-5 text-dark"
+										>$185</span
+									>
+								</div>
+								<h3 class="card-title h5 fw-bold mb-2">
+									Solis Monolith Amphora
+								</h3>
+								<p
+									class="card-text text-stone small flex-grow-1 mb-4"
+								>
+									Hand-coiled grogged stoneware finished in a
+									matte red iron-oxide wash with natural
+									wood-ash flecking along the shoulder.
+								</p>
+								<button
+									type="button"
+									class="btn btn-primary w-100 fw-semibold"
+									data-bs-toggle="modal"
+									data-bs-target="#vesselModal"
+									data-name="Solis Monolith Amphora"
+									data-specs="Height: 34 cm | Diameter: 19 cm | Weight: 2.4 kg"
+									data-material="Coarse iron-bearing riverbed stoneware with raw red oxide slip."
+								>
+									<i class="bi bi-eye me-2"></i>View
+									Specifications
+								</button>
+							</div>
+						</div>
+					</div>
+
+					<!-- Card 2 -->
+					<div
+						class="col-12 col-md-6 col-lg-4 vessel-col"
+						data-category="bowl"
+					>
+						<div class="card studio-card h-100">
+							<img
+								src="images/vessel-bowl.svg"
+								class="card-img-top"
+								alt="Vespera Low Table Bowl in deep forest ash glaze"
+							/>
+							<div class="card-body d-flex flex-column p-4">
+								<div
+									class="d-flex justify-content-between align-items-center mb-2"
+								>
+									<span class="badge studio-tag-olive"
+										>No. 02 &bull; Table Bowl</span
+									>
+									<span class="fw-bold fs-5 text-dark"
+										>$140</span
+									>
+								</div>
+								<h3 class="card-title h5 fw-bold mb-2">
+									Vespera Low Table Bowl
+								</h3>
+								<p
+									class="card-text text-stone small flex-grow-1 mb-4"
+								>
+									Wide-profile centerpiece basin glazed in
+									pine-ash celadon that pools into deep olive
+									moss tones across the interior curve.
+								</p>
+								<button
+									type="button"
+									class="btn btn-primary w-100 fw-semibold"
+									data-bs-toggle="modal"
+									data-bs-target="#vesselModal"
+									data-name="Vespera Low Table Bowl"
+									data-specs="Height: 12 cm | Diameter: 29 cm | Weight: 1.8 kg"
+									data-material="Washed pine wood ash, crushed feldspar, and local ball clay."
+								>
+									<i class="bi bi-eye me-2"></i>View
+									Specifications
+								</button>
+							</div>
+						</div>
+					</div>
+
+					<!-- Card 3 -->
+					<div
+						class="col-12 col-md-6 col-lg-4 vessel-col"
+						data-category="carafe">
+					
+						<div class="card studio-card h-100">
+							<img
+								src="images/vessel-carafe.svg"
+								class="card-img-top"
+								alt="Kantara Cylindrical Carafe in raw ochre stoneware"
+							/>
+							<div class="card-body d-flex flex-column p-4">
+								<div
+									class="d-flex justify-content-between align-items-center mb-2"
+								>
+									<span class="badge studio-tag-ochre"
+										>No. 03 &bull; Carafe</span
+									>
+									<span class="fw-bold fs-5 text-dark"
+										>$160</span
+									>
+								</div>
+								<h3 class="card-title h5 fw-bold mb-2">
+									Kantara Cylindrical Carafe
+								</h3>
+								<p
+									class="card-text text-stone small flex-grow-1 mb-4"
+								>
+									Wheel-thrown pouring vessel featuring an
+									ergonomic thumb-rest neck, vitrified satin
+									liner, and stone-burnished exterior.
+								</p>
+								<button
+									type="button"
+									class="btn btn-primary w-100 fw-semibold"
+									data-bs-toggle="modal"
+									data-bs-target="#vesselModal"
+									data-name="Kantara Cylindrical Carafe"
+									data-specs="Height: 27 cm | Diameter: 11.5 cm | Capacity: 1.1 Liters"
+									data-material="Buff stoneware burnished with river pebbles and sealed with beeswax."
+								>
+									<i class="bi bi-eye me-2"></i>View
+									Specifications
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<!-- Empty Search Alert -->
+				<div
+					id="emptySearchAlert"
+					class="alert studio-alert text-center mt-4 d-none"
+					role="alert"
+				>
+					<i class="bi bi-info-circle me-2"></i>No vessels matched
+					your search term.
+					<button
+						type="button"
+						id="clearSearchInline"
+						class="btn btn-link p-0 fw-bold ms-1"
+					>
+						Reset search
+					</button>
+				</div>
+			</div>
+		</main>
+
+		<!-- Footer Section (Studio Info, Contact Details, Social Media Icons) -->
+		<footer id="footer-contact" class="studio-footer pt-5 pb-4 mt-4">
+			<div class="container">
+				<div class="row g-4 pb-4 border-bottom studio-divider">
+					<!-- Column 1: Brand Info -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<div class="d-flex align-items-center gap-2 mb-3">
+							<i class="bi bi-hexagon-half text-primary fs-4"></i>
+							<span class="brand-title fw-bold fs-5"
+								>KILN &amp; TERRA</span
+							>
+						</div>
+						<p class="text-stone small mb-3">
+							Independent ceramic design studio producing
+							small-batch architectural vessels and tableware
+							fired in reduction kilns.
+						</p>
+						<p class="small text-stone mb-0">
+							<i class="bi bi-clock me-2 text-primary"></i>Tue
+							&ndash; Sat: 10:00 AM &ndash; 6:00 PM
+						</p>
+					</div>
+
+					<!-- Column 2: Contact Details -->
+					<div class="col-12 col-md-6 col-lg-4">
+						<h4 class="h6 text-uppercase fw-bold mb-3 letter-wide">
+							Contact Details
+						</h4>
+						<ul
+							class="list-unstyled small text-stone d-grid gap-2 mb-0"
+						>
+							<li>
+								<i
+									class="bi bi-geo-alt-fill text-primary me-2"
+								></i>
+								Plot 14, Potter’s Lane, Kohat, KP
+							</li>
+							<li>
+								<i
+									class="bi bi-telephone-fill text-primary me-2"
+								></i>
+								+92 300 555 0194
+							</li>
+							<li>
+								<i
+									class="bi bi-envelope-fill text-primary me-2"
+								></i>
+								studio@kilnandterra.com
+							</li>
+						</ul>
+					</div>
+
+					<!-- Column 3: Social Media Links with Bootstrap Icons -->
+					<div class="col-12 col-lg-4">
+						<h4 class="h6 text-uppercase fw-bold mb-3 letter-wide">
+							Follow the Studio
+						</h4>
+						<p class="small text-stone mb-3">
+							View kiln openings, glaze tests, and upcoming
+							seasonal drops.
+						</p>
+						<div class="d-flex gap-2">
+							<a
+								href="https://facebook.com"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="btn btn-outline-dark social-btn"
+								aria-label="Facebook"
+							>
+								<i class="bi bi-facebook"></i>
+							</a>
+							<a
+								href="https://linkedin.com"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="btn btn-outline-dark social-btn"
+								aria-label="LinkedIn"
+							>
+								<i class="bi bi-linkedin"></i>
+							</a>
+							<a
+								href="https://instagram.com"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="btn btn-outline-dark social-btn"
+								aria-label="Instagram"
+							>
+								<i class="bi bi-instagram"></i>
+							</a>
+							<a
+								href="https://github.com"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="btn btn-outline-dark social-btn"
+								aria-label="GitHub"
+							>
+								<i class="bi bi-github"></i>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<!-- Copyright & Attribution Row -->
+				<div
+					class="row pt-3 align-items-center text-center text-md-start"
+				>
+					<div class="col-12 col-md-6">
+						<small class="text-stone"
+							>&copy; 2026 KILN &amp; TERRA Studio. All rights
+							reserved.</small
+						>
+					</div>
+					<div class="col-12 col-md-6 text-md-end mt-2 mt-md-0">
+						<small class="fw-semibold text-dark"
+							>Designed &amp; Developed by Syed Ahmad Shah</small
+						>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<!-- Bootstrap Modal for Card Specifications -->
+		<div
+			class="modal fade"
+			id="vesselModal"
+			tabindex="-1"
+			aria-labelledby="vesselModalLabel"
+			aria-hidden="true"
+		>
+			<div class="modal-dialog modal-dialog-centered">
+				<div class="modal-content studio-modal">
+					<div class="modal-header border-bottom studio-divider">
+						<h5 class="modal-title fw-bold" id="vesselModalLabel">
+							Vessel Details
+						</h5>
+						<button
+							type="button"
+							class="btn-close"
+							data-bs-dismiss="modal"
+							aria-label="Close"
+						></button>
+					</div>
+					<div class="modal-body">
+						<p
+							class="small text-uppercase fw-bold text-primary mb-1"
+						>
+							Dimensions
+						</p>
+						<p id="modalSpecs" class="fw-semibold mb-3"></p>
+						<p
+							class="small text-uppercase fw-bold text-primary mb-1"
+						>
+							Clay &amp; Glaze
+						</p>
+						<p id="modalMaterial" class="text-stone mb-0"></p>
+					</div>
+					<div class="modal-footer border-top studio-divider">
+						<button
+							type="button"
+							class="btn btn-outline-dark"
+							data-bs-dismiss="modal"
+						>
+							Close
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Bootstrap 5.3 JS Bundle -->
+		<script
+			src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+			integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+			crossorigin="anonymous"
+		></script>
+
+		<!-- Interactive Modal, Dropdown Category Filter & Live Search -->
+		<script>
+			// Populate Specification Modal
+			const vesselModal = document.getElementById("vesselModal");
+			vesselModal.addEventListener("show.bs.modal", (event) => {
+				const btn = event.relatedTarget;
+				document.getElementById("vesselModalLabel").textContent =
+					btn.getAttribute("data-name");
+				document.getElementById("modalSpecs").textContent =
+					btn.getAttribute("data-specs");
+				document.getElementById("modalMaterial").textContent =
+					btn.getAttribute("data-material");
+			});
+
+			// Search Bar & Dropdown Category Filtering
+			const cards = document.querySelectorAll(".vessel-col");
+			const searchForm = document.getElementById("searchForm");
+			const searchInput = document.getElementById("searchInput");
+			const emptyAlert = document.getElementById("emptySearchAlert");
+			const resetFilterBtn = document.getElementById("resetFilterBtn");
+
+			function filterCards({ category = "all", query = "" }) {
+				let visibleCount = 0;
+				const q = query.trim().toLowerCase();
+
+				cards.forEach((card) => {
+					const matchesCat =
+						category === "all" ||
+						card.dataset.category === category;
+					const matchesText =
+						!q || card.textContent.toLowerCase().includes(q);
+					const show = matchesCat && matchesText;
+					card.classList.toggle("d-none", !show);
+					if (show) visibleCount++;
+				});
+
+				emptyAlert.classList.toggle("d-none", visibleCount > 0);
+				resetFilterBtn.classList.toggle(
+					"d-none",
+					category === "all" && !q,
+				);
+			}
+
+			searchForm.addEventListener("submit", (e) => {
+				e.preventDefault();
+				filterCards({ query: searchInput.value });
+			});
+
+			searchInput.addEventListener("input", () => {
+				filterCards({ query: searchInput.value });
+			});
+
+			document.querySelectorAll(".filter-option").forEach((item) => {
+				item.addEventListener("click", () => {
+					searchInput.value = "";
+					filterCards({ category: item.dataset.filter });
+				});
+			});
+
+			function resetAll() {
+				searchInput.value = "";
+				filterCards({ category: "all", query: "" });
+			}
+
+			resetFilterBtn.addEventListener("click", resetAll);
+			document
+				.getElementById("clearSearchInline")
+				.addEventListener("click", resetAll);
+		</script>
+	</body>
+</html>

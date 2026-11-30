@@ -1,0 +1,204 @@
+/* ==========================================================================
+   KILN & TERRA — Zero-Blue Bootstrap 5 Theme Override
+   ========================================================================== */
+
+:root {
+	--bg-alabaster: #f6f2ea;
+	--bg-sand: #ede6d8;
+	--bg-ivory: #fbf9f5;
+	--ink-charcoal: #1c1917;
+	--ink-stone: #57534e;
+	--accent-terra: #b4532a;
+	--accent-terra-dark: #923f1d;
+	--accent-olive: #2d3b32;
+	--border-warm: #d6cec0;
+
+	/* Override Bootstrap Default Blue Tokens */
+	--bs-primary: #b4532a;
+	--bs-primary-rgb: 180, 83, 42;
+	--bs-body-bg: #f6f2ea;
+	--bs-body-color: #1c1917;
+	--bs-link-color: #b4532a;
+	--bs-link-hover-color: #923f1d;
+	--bs-border-color: #d6cec0;
+}
+
+body {
+	background-color: var(--bg-alabaster);
+	color: var(--ink-charcoal);
+	font-family:
+		"Plus Jakarta Sans",
+		-apple-system,
+		BlinkMacSystemFont,
+		sans-serif;
+	line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+.brand-title {
+	font-family: "Fraunces", Georgia, serif;
+}
+
+/* Override Bootstrap Primary & Outline Buttons (Zero Blue) */
+.btn-primary {
+	--bs-btn-bg: #b4532a;
+	--bs-btn-border-color: #b4532a;
+	--bs-btn-hover-bg: #923f1d;
+	--bs-btn-hover-border-color: #923f1d;
+	--bs-btn-active-bg: #7c3417;
+	--bs-btn-active-border-color: #7c3417;
+	--bs-btn-focus-shadow-rgb: 180, 83, 42;
+	color: #fbf9f5;
+}
+
+.btn-outline-dark {
+	--bs-btn-color: #1c1917;
+	--bs-btn-border-color: #1c1917;
+	--bs-btn-hover-bg: #1c1917;
+	--bs-btn-hover-border-color: #1c1917;
+	--bs-btn-hover-color: #fbf9f5;
+	--bs-btn-active-bg: #1c1917;
+}
+
+.text-primary {
+	color: var(--accent-terra) !important;
+}
+.text-stone {
+	color: var(--ink-stone) !important;
+}
+.letter-wide {
+	letter-spacing: 0.08em;
+}
+.studio-divider {
+	border-color: var(--border-warm) !important;
+}
+
+/* Navbar & Dropdown */
+.studio-navbar {
+	background-color: rgba(246, 242, 234, 0.95);
+	backdrop-filter: blur(8px);
+	border-bottom: 1px solid var(--border-warm);
+}
+
+.studio-navbar .nav-link {
+	color: var(--ink-stone);
+}
+
+.studio-navbar .nav-link:hover,
+.studio-navbar .nav-link.active {
+	color: var(--accent-terra);
+}
+
+.studio-dropdown {
+	background-color: var(--bg-ivory);
+	border: 1px solid var(--border-warm);
+}
+
+.studio-dropdown .dropdown-item {
+	color: var(--ink-charcoal);
+}
+
+.studio-dropdown .dropdown-item:hover,
+.studio-dropdown .dropdown-item:active {
+	background-color: var(--bg-sand);
+	color: var(--accent-terra);
+}
+
+.studio-search-input {
+	background-color: var(--bg-ivory);
+	border-color: var(--border-warm);
+	color: var(--ink-charcoal);
+}
+
+.studio-search-input:focus {
+	background-color: var(--bg-ivory);
+	border-color: var(--accent-terra);
+	box-shadow: 0 0 0 0.2rem rgba(180, 83, 42, 0.2);
+}
+
+/* Header Section */
+.hero-header {
+	background-color: var(--bg-sand);
+	border-bottom: 1px solid var(--border-warm);
+}
+
+.studio-badge {
+	background-color: var(--accent-olive);
+	color: var(--bg-ivory);
+	letter-spacing: 0.06em;
+}
+
+.hero-heading {
+	line-height: 1.12;
+	letter-spacing: -0.02em;
+}
+
+.hero-image-card {
+	background-color: var(--bg-ivory);
+	border: 1px solid var(--border-warm);
+	border-radius: 12px;
+}
+
+/* Cards */
+.studio-card {
+	background-color: var(--bg-ivory);
+	border: 1px solid var(--border-warm);
+	border-radius: 10px;
+	overflow: hidden;
+	transition:
+		transform 0.2s ease,
+		border-color 0.2s ease;
+}
+
+.studio-card:hover {
+	transform: translateY(-4px);
+	border-color: var(--accent-terra);
+}
+
+.studio-card .card-img-top {
+	background-color: var(--bg-sand);
+	border-bottom: 1px solid var(--border-warm);
+}
+
+.studio-tag {
+	background-color: rgba(180, 83, 42, 0.14);
+	color: var(--accent-terra-dark);
+}
+
+.studio-tag-olive {
+	background-color: rgba(45, 59, 50, 0.14);
+	color: var(--accent-olive);
+}
+
+.studio-tag-ochre {
+	background-color: rgba(200, 157, 84, 0.24);
+	color: #6b4c16;
+}
+
+.studio-alert {
+	background-color: var(--bg-sand);
+	border: 1px solid var(--border-warm);
+	color: var(--ink-charcoal);
+}
+
+/* Footer & Modal */
+.studio-footer {
+	background-color: var(--bg-sand);
+	border-top: 1px solid var(--border-warm);
+}
+
+.social-btn {
+	width: 38px;
+	height: 38px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+}
+
+.studio-modal {
+	background-color: var(--bg-ivory);
+	border: 1px solid var(--border-warm);
+}
