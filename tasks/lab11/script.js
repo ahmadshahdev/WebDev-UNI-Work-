@@ -36,7 +36,7 @@ function mark() {
 	let p3 = document.createElement("p");
 	let ename = prompt("Enter user name ");
 	if (ename === null || ename === "") {
-		console.log("enter valid name");
+		alert("enter valid name");
 	} else {
 		let isConform = confirm("Mark the Attendence ?");
 
