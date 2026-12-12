@@ -16,7 +16,7 @@ This repository is **only for my university work**. It contains my assignments, 
 | 🔗 Live Link | All my course assignments, tasks and final prohect | [Go Live](https://ahmadshahdev.github.io/WebDev-UNI-Work-/) |
 | 📝 Assignments | All my course assignments | [Go to Assignments](./Assignments/) |
 | ✅ Tasks | Small tasks and practice work | [Go to Tasks](./Tasks/) |
-| 🚀 Final Project | My final semester project | [Go to Final Project](./Final%20Project/) |
+| 🚀 Final Project | My final semester project | [Go to Final Project](./final-project/) |
 
 ---
 
@@ -37,7 +37,7 @@ there are all the weekly tasks and practice exercises given by the teacher.
 
 My final project is an e-commerce website built with HTML and CSS. It includes product cards, "New" and discount badges, hover animations and a fully responsive layout.
 
-👉 [Open the Final Project folder](./Final%20Project/)
+👉 [Open the Final Project folder](./final-project/)
 
 ---
 
