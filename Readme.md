@@ -57,7 +57,10 @@ My final project is an e-commerce website built with HTML and CSS. It includes p
 
 - HTML
 - CSS
-
+- Js
+- Node.js
+- Express.js
+- Postgres
 ---
 
 ## 👤 Author
