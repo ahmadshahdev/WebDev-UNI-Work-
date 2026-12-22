@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Browse Items — Reclaim</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link rel="stylesheet" href="../assets/css/styles.css" />
+	</head>
+	<body class="min-h-screen flex flex-col bg-[#F8FAFC] text-[#1E293B]">
+		<!-- Navbar -->
+		<header
+			class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[#E2E8F0]"
+		>
+			<div
+				class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"
+			>
+				<a
+					href="index.html"
+					class="flex items-center gap-2 font-bold text-xl text-[#0F766E]"
+				>
+					<span
+						class="w-8 h-8 rounded-lg bg-[#0D9488] text-white flex items-center justify-center text-sm font-black"
+						>R</span
+					>
+					Reclaim
+				</a>
+				<nav
+					class="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748B]"
+				>
+					<a href="index.html" class="hover:text-[#0D9488] transition"
+						>Home</a
+					>
+					<a href="items.html" class="text-[#0D9488] font-semibold"
+						>Browse Items</a
+					>
+					<a
+						href="report.html"
+						class="hover:text-[#0D9488] transition"
+						>Report Item</a
+					>
+					<a
+						href="dashboard.html"
+						class="hover:text-[#0D9488] transition"
+						>Dashboard</a
+					>
+				</nav>
+				<a
+					href="report.html"
+					class="px-4 py-2 rounded-xl bg-[#F97316] hover:bg-orange-600 text-white text-sm font-semibold transition"
+				>
+					+ Report
+				</a>
+			</div>
+			<nav
+				class="md:hidden flex items-center justify-around border-t border-[#E2E8F0] py-2 text-xs font-medium text-[#64748B] bg-white"
+			>
+				<a href="index.html">Home</a>
+				<a href="items.html" class="text-[#0D9488] font-semibold"
+					>Browse</a
+				>
+				<a href="report.html">Report</a>
+				<a href="dashboard.html">Dashboard</a>
+			</nav>
+		</header>
+
+		<main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10">
+			<div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+				<div>
+					<h1 class="text-2xl sm:text-3xl font-bold text-[#1E293B]">
+						Browse Lost &amp; Found
+					</h1>
+					<p class="text-sm text-[#64748B] mt-1">
+						Search and filter reports across all campus categories
+					</p>
+				</div>
+				<p
+					id="results-count"
+					class="text-sm font-medium text-[#0D9488]"
+				></p>
+			</div>
+
+			<div id="alert-box" class="hidden mb-6"></div>
+
+			<!-- Filters Bar -->
+			<div
+				class="bg-white border border-[#E2E8F0] rounded-2xl p-4 mb-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3"
+			>
+				<input
+					id="filter-search"
+					type="text"
+					placeholder="Search title or location..."
+					class="lg:col-span-2 px-3.5 py-2.5 rounded-xl border border-[#E2E8F0] text-sm text-[#1E293B] placeholder-[#64748B] focus:outline-none focus:border-[#0D9488]"
+				/>
+
+				<select
+					id="filter-type"
+					class="px-3.5 py-2.5 rounded-xl border border-[#E2E8F0] text-sm text-[#1E293B] bg-white focus:outline-none focus:border-[#0D9488]"
+				>
+					<option value="">All Types</option>
+					<option value="lost">Lost</option>
+					<option value="found">Found</option>
+				</select>
+
+				<select
+					id="filter-category"
+					class="px-3.5 py-2.5 rounded-xl border border-[#E2E8F0] text-sm text-[#1E293B] bg-white focus:outline-none focus:border-[#0D9488]"
+				>
+					<option value="">All Categories</option>
+				</select>
+
+				<div class="flex gap-2">
+					<select
+						id="filter-status"
+						class="flex-1 px-3 py-2.5 rounded-xl border border-[#E2E8F0] text-sm text-[#1E293B] bg-white focus:outline-none focus:border-[#0D9488]"
+					>
+						<option value="">All Status</option>
+						<option value="open">Open</option>
+						<option value="claimed">Claimed</option>
+						<option value="returned">Returned</option>
+					</select>
+					<button
+						id="filter-reset"
+						type="button"
+						class="px-3 py-2.5 rounded-xl border border-[#E2E8F0] text-sm font-semibold text-[#64748B] hover:border-[#0D9488] hover:text-[#0D9488] transition"
+					>
+						Reset
+					</button>
+				</div>
+			</div>
+
+			<!-- Items Grid -->
+			<div
+				id="items-grid"
+				class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"
+			>
+				<p class="col-span-full text-center text-[#64748B] py-10">
+					Loading items...
+				</p>
+			</div>
+		</main>
+
+		<footer
+			class="bg-white border-t border-[#E2E8F0] py-6 text-center text-xs text-[#64748B]"
+		>
+			Reclaim — CS241 Web Development Term Project
+		</footer>
+
+		<script src="../assets/js/api.js"></script>
+		<script src="../assets/js/items.js"></script>
+	</body>
+</html>

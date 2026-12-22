@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Item Details — Reclaim</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link rel="stylesheet" href="../assets/css/styles.css" />
+	</head>
+	<body class="min-h-screen flex flex-col bg-[#F8FAFC] text-[#1E293B]">
+		<!-- Navbar -->
+		<header
+			class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[#E2E8F0]"
+		>
+			<div
+				class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"
+			>
+				<a
+					href="index.html"
+					class="flex items-center gap-2 font-bold text-xl text-[#0F766E]"
+				>
+					<span
+						class="w-8 h-8 rounded-lg bg-[#0D9488] text-white flex items-center justify-center text-sm font-black"
+						>R</span
+					>
+					Reclaim
+				</a>
+				<nav
+					class="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748B]"
+				>
+					<a href="index.html" class="hover:text-[#0D9488] transition"
+						>Home</a
+					>
+					<a href="items.html" class="hover:text-[#0D9488] transition"
+						>Browse Items</a
+					>
+					<a
+						href="report.html"
+						class="hover:text-[#0D9488] transition"
+						>Report Item</a
+					>
+					<a
+						href="dashboard.html"
+						class="hover:text-[#0D9488] transition"
+						>Dashboard</a
+					>
+				</nav>
+				<a
+					href="items.html"
+					class="px-4 py-2 rounded-xl border border-[#E2E8F0] hover:border-[#0D9488] text-sm font-semibold text-[#1E293B] transition"
+				>
+					← All Items
+				</a>
+			</div>
+			<nav
+				class="md:hidden flex items-center justify-around border-t border-[#E2E8F0] py-2 text-xs font-medium text-[#64748B] bg-white"
+			>
+				<a href="index.html">Home</a>
+				<a href="items.html">Browse</a>
+				<a href="report.html">Report</a>
+				<a href="dashboard.html">Dashboard</a>
+			</nav>
+		</header>
+
+		<main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-10">
+			<div id="alert-box" class="hidden mb-6"></div>
+
+			<!-- Item Detail Card -->
+			<section
+				id="item-detail-container"
+				class="bg-white border border-[#E2E8F0] rounded-2xl p-6 sm:p-8 shadow-sm mb-8"
+			>
+				<p class="text-[#64748B] text-center py-6">
+					Loading item details...
+				</p>
+			</section>
+
+			<!-- Claims & Verification Section -->
+			<div class="grid lg:grid-cols-2 gap-6">
+				<!-- Submit Claim Form -->
+				<section
+					class="bg-white border border-[#E2E8F0] rounded-2xl p-6 shadow-sm"
+				>
+					<h2 class="text-lg font-bold text-[#1E293B]">
+						Submit Ownership Claim
+					</h2>
+					<p class="text-sm text-[#64748B] mt-1 mb-5">
+						Provide specific proof (scratches, initials, contents)
+						so an admin can verify your claim.
+					</p>
+
+					<form id="claim-form" class="space-y-4">
+						<div>
+							<label
+								for="claimant_id"
+								class="block text-sm font-semibold text-[#1E293B] mb-1.5"
+								>Your Name *</label
+							>
+							<select
+								id="claimant_id"
+								required
+								class="w-full px-3.5 py-2.5 rounded-xl border border-[#E2E8F0] text-sm bg-white focus:outline-none focus:border-[#0D9488]"
+							>
+								<option value="">Select your account...</option>
+							</select>
+						</div>
+						<div>
+							<label
+								for="proof_description"
+								class="block text-sm font-semibold text-[#1E293B] mb-1.5"
+								>Proof of Ownership *</label
+							>
+							<textarea
+								id="proof_description"
+								rows="4"
+								required
+								placeholder="Describe a hidden detail only the real owner would know..."
+								class="w-full px-3.5 py-2.5 rounded-xl border border-[#E2E8F0] text-sm focus:outline-none focus:border-[#0D9488]"
+							></textarea>
+						</div>
+						<button
+							id="claim-submit-btn"
+							type="submit"
+							class="w-full py-2.5 rounded-xl bg-[#F97316] hover:bg-orange-600 text-white text-sm font-semibold transition"
+						>
+							Submit Claim
+						</button>
+					</form>
+				</section>
+
+				<!-- Existing Claims List -->
+				<section
+					class="bg-white border border-[#E2E8F0] rounded-2xl p-6 shadow-sm"
+				>
+					<h2 class="text-lg font-bold text-[#1E293B] mb-4">
+						Submitted Claims
+					</h2>
+					<div id="item-claims-list" class="space-y-3">
+						<p class="text-sm text-[#64748B]">Loading claims...</p>
+					</div>
+				</section>
+			</div>
+		</main>
+
+		<footer
+			class="bg-white border-t border-[#E2E8F0] py-6 text-center text-xs text-[#64748B]"
+		>
+			Reclaim — CS241 Web Development Term Project
+		</footer>
+
+		<script src="../assets/js/api.js"></script>
+		<script src="../assets/js/detail.js"></script>
+	</body>
+</html>

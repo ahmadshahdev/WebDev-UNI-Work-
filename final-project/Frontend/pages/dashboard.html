@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Admin Dashboard — Reclaim</title>
+		<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+		<link rel="stylesheet" href="../assets/css/styles.css" />
+	</head>
+	<body class="min-h-screen flex flex-col bg-[#F8FAFC] text-[#1E293B]">
+		<!-- Navbar -->
+		<header
+			class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[#E2E8F0]"
+		>
+			<div
+				class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"
+			>
+				<a
+					href="index.html"
+					class="flex items-center gap-2 font-bold text-xl text-[#0F766E]"
+				>
+					<span
+						class="w-8 h-8 rounded-lg bg-[#0D9488] text-white flex items-center justify-center text-sm font-black"
+						>R</span
+					>
+					Reclaim
+				</a>
+				<nav
+					class="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748B]"
+				>
+					<a href="index.html" class="hover:text-[#0D9488] transition"
+						>Home</a
+					>
+					<a href="items.html" class="hover:text-[#0D9488] transition"
+						>Browse Items</a
+					>
+					<a
+						href="report.html"
+						class="hover:text-[#0D9488] transition"
+						>Report Item</a
+					>
+					<a
+						href="dashboard.html"
+						class="text-[#0D9488] font-semibold"
+						>Dashboard</a
+					>
+				</nav>
+				<a
+					href="report.html"
+					class="px-4 py-2 rounded-xl bg-[#0D9488] hover:bg-[#0F766E] text-white text-sm font-semibold transition"
+				>
+					+ New Report
+				</a>
+			</div>
+			<nav
+				class="md:hidden flex items-center justify-around border-t border-[#E2E8F0] py-2 text-xs font-medium text-[#64748B] bg-white"
+			>
+				<a href="index.html">Home</a>
+				<a href="items.html">Browse</a>
+				<a href="report.html">Report</a>
+				<a href="dashboard.html" class="text-[#0D9488] font-semibold"
+					>Dashboard</a
+				>
+			</nav>
+		</header>
+
+		<main
+			class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 space-y-8"
+		>
+			<div>
+				<h1 class="text-2xl sm:text-3xl font-bold text-[#1E293B]">
+					Admin Verification Dashboard
+				</h1>
+				<p class="text-sm text-[#64748B] mt-1">
+					Review ownership claims, approve or reject requests, and
+					manage reported items.
+				</p>
+			</div>
+
+			<div id="alert-box" class="hidden"></div>
+
+			<!-- KPI Cards -->
+			<section class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+				<div class="bg-white border border-[#E2E8F0] rounded-2xl p-5">
+					<p class="text-xs font-semibold uppercase text-[#64748B]">
+						Total Items
+					</p>
+					<p
+						id="kpi-total-items"
+						class="text-3xl font-extrabold text-[#1E293B] mt-1"
+					>
+						—
+					</p>
+				</div>
+				<div class="bg-white border border-[#E2E8F0] rounded-2xl p-5">
+					<p class="text-xs font-semibold uppercase text-[#64748B]">
+						Open Items
+					</p>
+					<p
+						id="kpi-open-items"
+						class="text-3xl font-extrabold text-[#0D9488] mt-1"
+					>
+						—
+					</p>
+				</div>
+				<div class="bg-white border border-[#E2E8F0] rounded-2xl p-5">
+					<p class="text-xs font-semibold uppercase text-[#64748B]">
+						Pending Claims
+					</p>
+					<p
+						id="kpi-pending-claims"
+						class="text-3xl font-extrabold text-[#F97316] mt-1"
+					>
+						—
+					</p>
+				</div>
+				<div class="bg-white border border-[#E2E8F0] rounded-2xl p-5">
+					<p class="text-xs font-semibold uppercase text-[#64748B]">
+						Returned
+					</p>
+					<p
+						id="kpi-returned-items"
+						class="text-3xl font-extrabold text-[#0F766E] mt-1"
+					>
+						—
+					</p>
+				</div>
+			</section>
+
+			<!-- Claims Table -->
+			<section
+				class="bg-white border border-[#E2E8F0] rounded-2xl shadow-sm overflow-hidden"
+			>
+				<div class="px-6 py-4 border-b border-[#E2E8F0]">
+					<h2 class="text-lg font-bold text-[#1E293B]">
+						Ownership Claims
+					</h2>
+				</div>
+				<div class="overflow-x-auto">
+					<table class="w-full text-sm text-left">
+						<thead
+							class="bg-[#F8FAFC] text-xs uppercase font-semibold text-[#64748B]"
+						>
+							<tr>
+								<th class="py-3 px-4">Item</th>
+								<th class="py-3 px-4">Claimant</th>
+								<th class="py-3 px-4">Proof</th>
+								<th class="py-3 px-4">Status</th>
+								<th class="py-3 px-4 text-right">Actions</th>
+							</tr>
+						</thead>
+						<tbody id="claims-table-body">
+							<tr>
+								<td
+									colspan="5"
+									class="py-8 text-center text-[#64748B]"
+								>
+									Loading claims...
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<!-- Items Management Table -->
+			<section
+				class="bg-white border border-[#E2E8F0] rounded-2xl shadow-sm overflow-hidden"
+			>
+				<div class="px-6 py-4 border-b border-[#E2E8F0]">
+					<h2 class="text-lg font-bold text-[#1E293B]">
+						Manage All Items
+					</h2>
+				</div>
+				<div class="overflow-x-auto">
+					<table class="w-full text-sm text-left">
+						<thead
+							class="bg-[#F8FAFC] text-xs uppercase font-semibold text-[#64748B]"
+						>
+							<tr>
+								<th class="py-3 px-4">Title</th>
+								<th class="py-3 px-4">Type</th>
+								<th class="py-3 px-4">Category</th>
+								<th class="py-3 px-4">Status</th>
+								<th class="py-3 px-4 text-right">Actions</th>
+							</tr>
+						</thead>
+						<tbody id="items-table-body">
+							<tr>
+								<td
+									colspan="5"
+									class="py-8 text-center text-[#64748B]"
+								>
+									Loading items...
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+		</main>
+
+		<footer
+			class="bg-white border-t border-[#E2E8F0] py-6 text-center text-xs text-[#64748B]"
+		>
+			Reclaim — CS241 Web Development Term Project
+		</footer>
+
+		<script src="../assets/js/api.js"></script>
+		<script src="../assets/js/dashboard.js"></script>
+	</body>
+</html>
