@@ -67,3 +67,17 @@ function statusBadge(status) {
     const cls = map[status] || 'bg-slate-100 text-slate-600 border-slate-200';
     return `<span class="px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide rounded-full border ${cls}">${status}</span>`;
 }
+
+// Mobile hamburger menu toggle
+document.addEventListener('DOMContentLoaded', () => {
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isOpen = !mobileMenu.classList.contains('hidden');
+            menuBtn.setAttribute('aria-expanded', isOpen);
+        });
+    }
+});

@@ -8,6 +8,7 @@
 		<link rel="stylesheet" href="../assets/css/styles.css" />
 	</head>
 	<body class="min-h-screen flex flex-col bg-[#F8FAFC] text-[#1E293B]">
+		
 		<!-- Navbar -->
 		<header
 			class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-[#E2E8F0]"
@@ -25,6 +26,8 @@
 					>
 					Reclaim
 				</a>
+
+				<!-- Desktop Nav -->
 				<nav
 					class="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748B]"
 				>
@@ -41,27 +44,83 @@
 					>
 					<a
 						href="dashboard.html"
-						class="text-[#0D9488] font-semibold"
+						class="hover:text-[#0D9488] transition"
 						>Dashboard</a
 					>
+					<a href="login.html" class="hover:text-[#0D9488] transition"
+						>Join</a
+					>
 				</nav>
+
+				<!-- Right CTA (Desktop) -->
 				<a
 					href="report.html"
-					class="px-4 py-2 rounded-xl bg-[#0D9488] hover:bg-[#0F766E] text-white text-sm font-semibold transition"
+					class="hidden md:inline-block px-4 py-2 rounded-xl bg-[#F97316] hover:bg-orange-600 text-white text-sm font-semibold transition"
 				>
-					+ New Report
+					+ Report
 				</a>
+
+				<!-- Hamburger Button (Mobile) -->
+				<button
+					id="mobile-menu-btn"
+					type="button"
+					aria-label="Toggle navigation menu"
+					aria-expanded="false"
+					class="md:hidden p-2 rounded-lg text-[#1E293B] hover:bg-slate-100 focus:outline-none transition"
+				>
+					<svg
+						class="w-6 h-6"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						viewBox="0 0 24 24"
+					>
+						<path
+							stroke-linecap="round"
+							stroke-linejoin="round"
+							d="M4 6h16M4 12h16M4 18h16"
+						/>
+					</svg>
+				</button>
 			</div>
-			<nav
-				class="md:hidden flex items-center justify-around border-t border-[#E2E8F0] py-2 text-xs font-medium text-[#64748B] bg-white"
+
+			<!-- Collapsible Mobile Menu -->
+			<div
+				id="mobile-menu"
+				class="hidden md:hidden border-t border-[#E2E8F0] bg-white px-4 py-3 space-y-1"
 			>
-				<a href="index.html">Home</a>
-				<a href="items.html">Browse</a>
-				<a href="report.html">Report</a>
-				<a href="dashboard.html" class="text-[#0D9488] font-semibold"
+				<a
+					href="index.html"
+					class="block px-3 py-2 rounded-lg text-sm font-medium text-[#1E293B] hover:bg-teal-50 hover:text-[#0D9488] transition"
+					>Home</a
+				>
+				<a
+					href="items.html"
+					class="block px-3 py-2 rounded-lg text-sm font-medium text-[#1E293B] hover:bg-teal-50 hover:text-[#0D9488] transition"
+					>Browse Items</a
+				>
+				<a
+					href="report.html"
+					class="block px-3 py-2 rounded-lg text-sm font-medium text-[#1E293B] hover:bg-teal-50 hover:text-[#0D9488] transition"
+					>Report Item</a
+				>
+				<a
+					href="dashboard.html"
+					class="block px-3 py-2 rounded-lg text-sm font-medium text-[#1E293B] hover:bg-teal-50 hover:text-[#0D9488] transition"
 					>Dashboard</a
 				>
-			</nav>
+				<a
+					href="login.html"
+					class="block px-3 py-2 rounded-lg text-sm font-medium text-[#1E293B] hover:bg-teal-50 hover:text-[#0D9488] transition"
+					>Join</a
+				>
+				<a
+					href="report.html"
+					class="block mt-2 text-center px-4 py-2.5 rounded-xl bg-[#F97316] hover:bg-orange-600 text-white text-sm font-semibold transition"
+				>
+					+ Report Lost / Found
+				</a>
+			</div>
 		</header>
 
 		<main
